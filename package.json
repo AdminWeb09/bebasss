@@ -1,0 +1,21 @@
+{
+  "name": "tugasku-reminder",
+  "version": "1.0.0",
+  "description": "Website pengingat tugas dengan Web Push Notification yang muncul meskipun website tidak dibuka",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "task-reminder",
+    "web-push",
+    "pwa",
+    "notifications"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "web-push": "^3.6.7"
+  }
+}
